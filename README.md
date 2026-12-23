@@ -45,11 +45,7 @@ Details: [PORTFOLIO-MLE-AI-GUIDE.md](https://github.com/acaciodemetrio/ml-ai-por
 
 - Portfolio hub: **https://github.com/acaciodemetrio/ml-ai-portfolio**
 - GitHub: [@acaciodemetrio](https://github.com/acaciodemetrio)
-
-<!--
-Optional: add LinkedIn once you are comfortable publishing it
-- LinkedIn: https://www.linkedin.com/in/your-handle
--->
+- LinkedIn: [acaciopassos](https://www.linkedin.com/in/acaciopassos/)
 
 ---
 
