@@ -1,4 +1,4 @@
-# Hi, I'm Acacio Demetrio
+# Hi, I'm Acácio Demétrio
 
 Data and **machine learning** practitioner focused on systems that survive contact with production: correct data splits, measurable quality, train–serve parity, and LLM apps that are **evaluated**, not vibes-checked.
 
