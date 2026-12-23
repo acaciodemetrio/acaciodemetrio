@@ -10,7 +10,7 @@ By day I work on **ML and data products in a large-scale marketplace** (pricing,
 
 Central roadmap and specs:
 
-[![ml-ai-portfolio](https://img.shields.io/badge/meta-repo-ml--ai--portfolio-181717?style=flat-square&logo=github)](https://github.com/acaciodemetrio/ml-ai-portfolio)
+[![ml-ai-portfolio](https://img.shields.io/badge/ml--ai--portfolio-roadmap-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/acaciodemetrio/ml-ai-portfolio)
 
 | Track | Theme |
 |-------|--------|
